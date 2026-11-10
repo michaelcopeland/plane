@@ -107,7 +107,7 @@ export function AuthUniqueCodeForm(props: TAuthUniqueCodeForm) {
             onChange={(e) => handleFormChange("email", e.target.value)}
             placeholder={t("auth.common.email.placeholder")}
             className="h-10 w-full border-0 disable-autofill-style placeholder:text-placeholder"
-            autoComplete="off"
+            autoComplete="email"
             disabled
           />
           {uniqueCodeFormData.email.length > 0 && (
@@ -134,7 +134,7 @@ export function AuthUniqueCodeForm(props: TAuthUniqueCodeForm) {
           onChange={(e) => handleFormChange("code", e.target.value)}
           placeholder={t("auth.common.unique_code.placeholder")}
           className="h-10 w-full border border-strong !bg-surface-1 pr-12 disable-autofill-style placeholder:text-placeholder"
-          autoComplete="off"
+          autoComplete="one-time-code"
           autoFocus
         />
         <div className="flex w-full items-center justify-between px-1 pt-1 text-11">

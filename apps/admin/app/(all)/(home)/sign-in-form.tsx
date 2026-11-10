@@ -144,7 +144,7 @@ export function InstanceSignInForm() {
                 placeholder="name@company.com"
                 value={formData.email}
                 onChange={(e) => handleFormChange("email", e.target.value)}
-                autoComplete="off"
+                autoComplete="email"
                 autoFocus
               />
             </div>
@@ -163,7 +163,7 @@ export function InstanceSignInForm() {
                   placeholder="Enter your password"
                   value={formData.password}
                   onChange={(e) => handleFormChange("password", e.target.value)}
-                  autoComplete="off"
+                  autoComplete="current-password"
                 />
                 {showPassword ? (
                   <button
